@@ -59,7 +59,7 @@ flutter run -d chrome
 
 ## Комплект для сдачи
 
-- [Презентация, 6 слайдов](Meridian.pptx) и [полный текст защиты для двух участников](Текст%20защиты.docx).
+- [Презентация, 6 слайдов](Meridian.pptx).
 - [Опубликованный оригинал](reference/original.png), [область сравнения](reference/reference.png) и [источник с лицензией](reference/SOURCE.md).
 - [До](evidence/v1.png), [после](evidence/v2.png), [сравнение в одном размере](evidence/comparison.png).
 - [Фрагмент диалога](evidence/dialogue.md), [детали счёта](evidence/detail.png), [выписка](evidence/history.png).
